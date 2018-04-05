@@ -39,3 +39,13 @@ Now, fire up Emacs and install `elpy`. Switch to *scratch* buffer and run
 (add-to-list 'package-archives
              '("elpy" . "https://jorgenschaefer.github.io/packages/")) ;; <-- move to the last bracket and C-x C-e again
 ```
+
+Now press `M-x` and then type `package-refresh-contents` and then press Enter (Return key) to load the contents of the new repository.
+After that press `M-x` and then type `package-install` [press Enter]  `elpy`  [press Enter] to install elpy.
+
+To activate elpy when Emacs start, edit your ~/.emacs and add these following lines
+```lisp
+(package-initialize)
+(elpy-enable)
+(pyvenv-activate "/home/user/.emacs.d/ep3") ;; change user to your actual username
+```
