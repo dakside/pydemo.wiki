@@ -9,6 +9,6 @@ Short answer: Use [Anaconda](https://www.anaconda.com/download/)
 
 ## Recommended setup
 
-- Linux: [[Emacs + elpy installation guide|Emacs-&-elpy]]
+- Linux: [[Emacs + elpy installation guide|linux-setup]]
 - Mac OS: [To be added]
 - Windows: [To be added]
