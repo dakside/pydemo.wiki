@@ -11,4 +11,4 @@ Short answer: Use [Anaconda](https://www.anaconda.com/download/)
 
 - Linux: [[Emacs + elpy installation guide|linux-setup]]
 - Mac OS: [To be added]
-- Windows: [[Windows setup guide|windows-setup]]
+- Windows: [[VS Code & Conda|VSCode-Conda-Installation]]
