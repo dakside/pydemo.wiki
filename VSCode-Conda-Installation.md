@@ -2,7 +2,7 @@ It can be tricky to setup a complete Python development environment on Windows. 
 
 1. Download and install [https://www.anaconda.com/download/](https://www.anaconda.com/download/)
 2. Install Visual Studio code [https://code.visualstudio.com/docs/setup/setup-overview](https://code.visualstudio.com/docs/setup/setup-overview)
-3. Download Visual Studio cheat sheet [https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+3. Download Visual Studio cheat sheet [https://code.visualstudio.com/docs/getstarted/keybindings#_keyboard-shortcuts-reference](https://code.visualstudio.com/docs/getstarted/keybindings#_keyboard-shortcuts-reference)
 4. Install Python module for Visual Studio code [https://code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial)
 5. Enable unittest (File > Preferences > Settings), this will open settings.json. Edit the right pane (USER SETTINGS) to something like this
 ```javascript
