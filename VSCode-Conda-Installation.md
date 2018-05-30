@@ -15,4 +15,11 @@ It can be tricky to setup a complete Python development environment on Windows. 
 }
 ```
 7. (Optional) Download and install Git from [https://git-scm.com/downloads](https://git-scm.com/downloads)
-
+8. Some useful conda commands
+```bash
+conda create -n conda_py27 python=2.7 anaconda
+conda create -n conda_py34 python=3.4 anaconda
+source activate conda_py27
+# on Windows
+activate conda_py27
+```
